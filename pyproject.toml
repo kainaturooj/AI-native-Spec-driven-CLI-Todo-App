@@ -1,0 +1,17 @@
+[project]
+name = "console-todo-app"
+version = "0.1.0"
+description = "A simple console-based todo application"
+readme = "README.md"
+requires-python = ">=3.13"
+authors = [
+    { name = "Claude Code", email = "claude@example.com" }
+]
+dependencies = []
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools"
+
+[tool.setuptools.packages.find]
+where = ["src"]
